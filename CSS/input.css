@@ -1,0 +1,45 @@
+#in {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+    margin-bottom: 15px;
+    font-family: 'Poppins', sans-serif;
+    color: #3e4455;
+}
+
+#i {
+    width: 60%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+    margin-bottom: 15px;
+    font-family: 'Poppins', sans-serif;
+    color: #3e4455;
+}
+
+@media (max-width: 1200px) {
+    #i {
+        width: 70%;
+    }
+}
+
+@media (max-width: 992px) {
+    #i {
+        width: 80%;
+    }
+}
+
+@media (max-width: 768px) {
+    #i {
+        width: 90%;
+    }
+}
+
+@media (max-width: 576px) {
+    #i {
+        width: 100%;
+    }
+}

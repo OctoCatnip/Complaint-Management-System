@@ -1,0 +1,199 @@
+/* General Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: #fffbf7;
+  text-align: center;
+  padding-top: 50px;
+  color: #333;
+}
+
+/* Header */
+header {
+  width: 100%;
+  padding: 10px 30px; 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.2rem; 
+  font-weight: bold;
+  position: absolute;
+  top: 0;
+  left: 0;
+  color: black;
+}
+
+.header-title {
+  margin: 0;
+  font-size: 1.8rem; 
+}
+
+/* Navigation */
+.nav {
+  display: flex;
+  gap: 30px; 
+}
+
+.nav a {
+  text-decoration: none;
+  font-size: 1.2rem; 
+  color: black;
+  font-weight: bold;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+/* Main Container */
+.container {
+  width: 95%; 
+  max-width: 1600px; 
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 100px;
+  margin: 0 auto;
+}
+
+/* Text Section */
+.text-section {
+  flex: 1;
+  text-align: left;
+  padding-right: 20px; 
+}
+
+h1 {
+  font-size: 3.5rem;
+  color: #222;
+  margin-bottom: 20px; 
+}
+
+p {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 30px; 
+}
+
+.btn {
+  background: #3b5bdb;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.btn:hover {
+  background: #2c4cc9;
+}
+
+/* Image Section */
+.image-section {
+  flex: 1.2; 
+  padding-left: 20px;
+}
+
+.image-section img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+span {
+  color: #3b5bdb;
+}
+
+/* Responsive Styles */
+@media (max-width: 1200px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .text-section {
+    padding-right: 0;
+    text-align: center;
+  }
+
+  .image-section {
+    padding-left: 0;
+    margin-top: 20px;
+  }
+
+  h1 {
+    font-size: 3rem;
+  }
+
+  p {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .header-title {
+    font-size: 1.5rem;
+  }
+
+  .container {
+    margin-top: 80px;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  p {
+    font-size: 1rem;
+  }
+
+  .btn {
+    font-size: 0.9rem;
+    padding: 8px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-title {
+    font-size: 1.2rem;
+  }
+
+  .nav a {
+    font-size: 1rem;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  p {
+    font-size: 0.9rem;
+  }
+
+  .btn {
+    font-size: 0.8rem;
+    padding: 6px 12px;
+  }
+}
